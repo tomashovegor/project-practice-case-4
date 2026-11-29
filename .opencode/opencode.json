@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": [
+    {
+      "id": "python-datascience",
+      "name": "Python Data Science",
+      "description": "Guidance for data analysis, machine learning, and data visualization using Python libraries like pandas, scikit-learn, and CatBoost",
+      "path": ".opencode/skills/python-datascience.md"
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle Competitions",
+      "description": "Best practices for participating in Kaggle competitions, using Kaggle datasets, and submitting solutions",
+      "path": ".opencode/skills/kaggle.md"
+    }
+  ],
+  "instructions": "This project is a machine learning solution for predicting delivery delays. Use the Python Data Science and Kaggle skills for guidance on best practices. The project is organized into 5 analysis stages (Stage_0 through Stage_4). Read the README.md and documentation in docs/ folder for project overview."
+}
