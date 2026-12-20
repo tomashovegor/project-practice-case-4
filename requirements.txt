@@ -8,3 +8,4 @@ catboost==1.2.2
 jupyter==1.0.0
 ipython==8.18.1
 phik==0.12.5
+matplotlib-inline==0.1.7
