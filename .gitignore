@@ -1,4 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
 .venv/
 catboost_info/
-.ipynb_checkpoints/
-__pycache__/
